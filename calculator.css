@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.container {
+    width: 100%;
+    max-width: 360px;
+    background-color: white;
+    box-shadow: rgba(190, 190, 193, 0.2) 0px 7px 29px 0px;
+    padding: 15px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.display {
+    height: 4.5rem;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 15px;
+    font-size: 1.8rem;
+    outline: none;
+    border: none;
+    text-align: right;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    border: none;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.operator {
+    background-color: #f0f0f0;
+    color: #ff9500;
+    font-weight: bold;
+}
+
+@media (max-width: 480px) {
+    .display {
+        height: 4rem;
+        font-size: 1.6rem;
+    }
+    /* .container{
+        min-height: 100%;
+    } */
+
+    button {
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    .container {
+        max-width: 420px;
+    }
+
+    .display {
+        height: 5.5rem;
+        font-size: 2.2rem;
+    }
+
+    button {
+        font-size: 1.4rem;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        max-width: 480px;
+    }
+
+    .display {
+        height: 6rem;
+        font-size: 2.5rem;
+    }
+
+    button {
+        font-size: 1.6rem;
+    }
+}
+
+@media (min-width: 1025px) {
+    .container {
+        max-width: 480px;
+    }
+
+    .display {
+        height: 6.5rem;
+        font-size: 2.8rem;
+    }
+
+    button {
+        font-size: 1.8rem;
+    }
+}
